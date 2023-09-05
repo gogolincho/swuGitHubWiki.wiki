@@ -1,1 +1,3 @@
-Welcome to the swuGitHubWiki wiki!
+# Navigation
+
+[Home page](Home)
