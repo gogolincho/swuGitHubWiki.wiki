@@ -1,7 +1,7 @@
-# What trees?
+# The trees?
 
 #### The 'tree' command is a basic command you can use on any cmd terminal.
-_**This is the best thing I have learned this year!**_ _- Petkan Draganov_
+_**This is something I have learned this year!**_ _- G.P. Dqkcho _
 
 
 To use it simply open up the command prompt, type tree, and hit ENTER.
