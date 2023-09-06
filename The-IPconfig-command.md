@@ -1,9 +1,9 @@
-# Configuring the ip?! That sounds dangerous and complicated...
+# Configuring the ip?!
 
-But it is definitely not! This just gives you information about your Windows IP configuration.
+ This just gives you information about your Windows IP configuration.
 
 
-## How do I do this exactly?
+## How do you do this exactly?
 
 Navigage to the Windows search bar, type *cmd*, and press enter. After that, type ipconfig and hit enter again.
 
