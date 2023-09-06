@@ -1,4 +1,4 @@
-# Let me Ping... this real quick
+# This is Pingformation
 
 ## Find information about the speed of your connection relative to a specific IP address.
 
